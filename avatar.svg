@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 300">
+  <!-- Simple placeholder Summer: blonde side ponytail, red bow.
+       The script prefers avatar.gif/png/webp over this file. -->
+  <ellipse cx="152" cy="120" rx="20" ry="95" fill="#f7c948" stroke="#333" stroke-width="3"/>
+  <ellipse cx="100" cy="72" rx="56" ry="58" fill="#f7c948" stroke="#333" stroke-width="3"/>
+  <ellipse cx="100" cy="86" rx="42" ry="44" fill="#ffe3c2" stroke="#333" stroke-width="3"/>
+  <path d="M58 78 Q100 30 142 78 L142 62 Q100 22 58 62 Z" fill="#f7c948"/>
+  <ellipse cx="82" cy="140" rx="20" ry="13" fill="#e63950" stroke="#333" stroke-width="3"/>
+  <ellipse cx="118" cy="140" rx="20" ry="13" fill="#e63950" stroke="#333" stroke-width="3"/>
+  <circle cx="100" cy="140" r="9" fill="#e63950" stroke="#333" stroke-width="3"/>
+  <rect x="62" y="150" width="76" height="78" rx="14" fill="#3a3f4a" stroke="#333" stroke-width="3"/>
+  <polygon points="64,224 136,224 152,278 48,278" fill="#2b3a67" stroke="#333" stroke-width="3"/>
+  <ellipse cx="84" cy="92" rx="7" ry="11" fill="#8a3b12"/>
+  <ellipse cx="116" cy="92" rx="7" ry="11" fill="#8a3b12"/>
+  <path d="M90 112 Q100 121 110 112" fill="none" stroke="#333" stroke-width="3" stroke-linecap="round"/>
+  <line x1="40" y1="250" x2="14" y2="288" stroke="#c98a4b" stroke-width="6" stroke-linecap="round"/>
+  <line x1="160" y1="250" x2="186" y2="288" stroke="#c98a4b" stroke-width="6" stroke-linecap="round"/>
+</svg>
